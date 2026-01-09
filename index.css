@@ -1,0 +1,27 @@
+h1 {
+ text-align: center;
+ font-size: xx-large;
+}
+
+.grid-container {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 10px;
+}
+.grid-container img {
+ width: 100%;
+ height: auto;
+}
+.sentence-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;             
+}
+
+.Par1, .Par2, .Par3 {
+  margin-top: 40px;
+  text-align: center;
+}
+.Par1 { font-weight: bold; }
+
+
